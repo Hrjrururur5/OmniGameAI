@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmniGame AI</string>
+    <string name="accessibility_desc">Automatically pops up the OmniGame AI floating menu when you open a selected game, hides it when you leave, and performs taps/holds when Auto-Control is enabled.</string>
+</resources>
